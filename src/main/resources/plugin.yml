@@ -1,0 +1,15 @@
+name: MegaWalls
+version: '${project.version}'
+main: com.brisas.megawalls.MegaWalls
+api-version: '1.21'
+author: Brisas
+description: Recriacao do modo Mega Walls (base MVP)
+commands:
+  mw:
+    description: Comando principal do Mega Walls
+    usage: /mw <ajuda|comecar|parar|kit|setlobby|setspawn|setwither|setwall|status>
+    aliases: [megawalls]
+permissions:
+  megawalls.admin:
+    description: Permite configurar e controlar as partidas
+    default: op

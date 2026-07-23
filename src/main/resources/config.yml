@@ -1,0 +1,38 @@
+# =========================================================
+#  MEGA WALLS - Configuracao
+#  Voce NAO precisa editar isso na mao: use os comandos
+#  /mw setlobby, /mw setspawn, /mw setwither, /mw setwall
+#  dentro do jogo. Eles salvam tudo aqui automaticamente.
+# =========================================================
+
+# Nome do mundo onde a arena fica (o mundo padrao geralmente e "world")
+world: world
+
+# Quantos jogadores no minimo para a partida comecar sozinha
+min-jogadores: 2
+
+# Segundos de contagem antes de comecar depois de ter jogadores suficientes
+countdown-segundos: 20
+
+# Duracao da fase de preparacao (walls levantadas), em segundos
+tempo-preparacao: 180
+
+# Vida de cada Wither (o boss que cada time defende)
+vida-wither: 300
+
+# Material usado para levantar as walls na fase de preparacao
+# (ex: STONE, GLASS, OAK_PLANKS). Elas somem quando as walls caem.
+material-wall: STONE
+
+# Time de spawn / withers / walls -- preenchido pelos comandos
+# (deixe como esta; os comandos escrevem aqui)
+lobby: null
+times:
+  VERMELHO:
+    spawn: null
+    wither: null
+    wall: null
+  AZUL:
+    spawn: null
+    wither: null
+    wall: null
